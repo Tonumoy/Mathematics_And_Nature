@@ -1,0 +1,12 @@
+L01: Right now, this patch of ocean has a fever. Two and a half degrees too hot. And it can dry up rain across the planet.
+L02: 1877. India's monsoon failed. Millions starved, and nobody knew why.
+L03: Fix: send a mathematician. Gilbert Walker crunched decades of weather records by hand.
+L04: He found a see-saw: air pressure over the Pacific rocks, and India's rain rocks with it.
+L05: Problem: he couldn't explain why. For forty-five years, nobody could.
+L06: Fix: 1969. Jacob Bjerknes. Winds push warm water west. When they weaken, it sloshes east, and that weakens the wind more.
+L07: Turn that feedback up a little, and calm wobbles become giant swings.
+L08: Problem: 1982. The biggest El Niño on record so far, and nobody spotted it until it had nearly peaked.
+L09: Fix: nearly seventy buoys across the Pacific, watching the warm water every day since 1994.
+L10: That's how we saw this one coming: about an eighty percent chance it stays strong into 2027.
+L11: We can see it now. We can't stop it. Every fix made a new problem.
+L12: Next chain: how did we beat the dark?

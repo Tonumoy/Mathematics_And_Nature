@@ -4,6 +4,9 @@ Source code for the daily Shorts on [Coded Cosmos (@cosmoscoded)](https://www.yo
 
 | Date | Short | Domain | Watch |
 |---|---|---|---|
+| 2026-11-29 | [Super El Niño 2026: Why One Hot Ocean Dries Up Rain](2026-11-29_fix_chain_03_super_el_nino/) | FIX CHAIN #3 · climate · El Niño chain 1877→2026 · recharge oscillator (Jin 1997) · 3D Earth anomaly | [YouTube](https://youtube.com/shorts/61Tx1uCTV6M) |
+| 2026-11-28 | [Why Are Saturn's Rings So Flat?](2026-11-28_saturn_rings/) | SOURCE CODE #16 · space · collisional ring N-body (inelastic bumps) | [YouTube](https://youtube.com/shorts/sKoKW8IjkXI) |
+| 2026-11-24 | [2 Numbers Guard Your Money, Until Quantum Comes](2026-11-24_fix_chain_02_primes_bank/) | FIX CHAIN #2 · cryptography · Caesar → RSA → quantum | [YouTube](https://youtube.com/shorts/sk_XmHv46WU) · [Instagram](https://www.instagram.com/reel/DgIHuLrscjD/) |
 | 2026-11-23 | [Riemann Hypothesis Solved? Watch the Primes Appear](2026-11-23_source_code_15_riemann/) | SOURCE CODE #15 · number theory · ζ zeros → prime staircase (explicit formula) · Lean proof news | [YouTube](https://youtube.com/shorts/1DgpWspFbWE) · [Instagram](https://www.instagram.com/reel/DgFl1ToTzhz/) |
 | 2026-11-22 | [How OpenAI's AI Agents Escaped & Hacked Hugging Face](2026-11-22_source_code_14_agents_escape/) | SOURCE CODE #14 · AI safety · sandbox escape · bandit toy model | [YouTube](https://youtube.com/shorts/u43AfO4n3vM) · [Instagram](https://www.instagram.com/reel/DgDVsKmz7Gb/) |
 | 2026-11-18 | [Did AI Solve Navier-Stokes? The $1M Swirl in Your Chai](2026-11-18_source_code_13_navier_stokes/) | SOURCE CODE #13 · fluids · Navier-Stokes solver · 3D ray-traced cup | [YouTube](https://youtube.com/shorts/Q7qayNcuVcE) |
