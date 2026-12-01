@@ -1,0 +1,12 @@
+L01|Last week, a giant wave tore the end off Pacifica Pier.
+L02|But the wave was only the last push. The pier had cracked in June.
+L03|Every fix for piers has made a new problem.
+L04|Piers used to be wood. Then a tiny clam moved in.
+L05|It drills through wood. Near San Francisco in 1920, it wrecked a pier every two weeks.
+L06|So we coated wood in poison tar. It only soaked in a little, so clams got past it.
+L07|So we built piers of concrete, with steel bars inside. Like this one.
+L08|But salt water seeps in. Steel rusts, and rust takes more room than steel.
+L09|It pushes like a tree root, and cracks the concrete.
+L10|Then the sea rose, about ten inches here since 1900.
+L11|Higher water lets bigger waves reach the pier. A wave twice as tall carries four times the energy.
+L12|Every fix worked for a while. Then the sea found the next weak spot.
