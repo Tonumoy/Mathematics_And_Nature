@@ -1,0 +1,13 @@
+# FACTS - Delimitation Bill explainer (2 Dec 2026)
+- Lok Sabha 543 seats; state split based on 1971 census; 42nd Amendment (1976) froze shares 25 yrs; 84th (2001) extended to first census after 2026; 87th (2003) boundaries on 2001 census; commission orders 2008. Source: PRS "Issues for Consideration: Delimitation Bills Nov 2026".
+- Census 1971: 54.8 crore (548,159,652). Census 2011: 121.1 crore (1,210,854,977). Source: Census of India.
+- April 2026: Constitution (131st Amendment) Bill failed in Lok Sabha 17 Apr 2026, 298 for, 230 against (Wikipedia; needed 2/3 of present & voting = 352 per owner brief - VERIFY). 
+- Nov 2026 package introduced 30 Nov 2026: Constitution (132nd Amendment) Bill, Delimitation (Second) Bill, UT Laws (Amendment) Second Bill (PRS).
+- 132nd: each state's/UT's seats +50% at first delimitation; odd counts round up (Rajasthan 37.5 -> 38); Lok Sabha max 850 (815 states + 35 UTs); state shares frozen until 2051; boundaries on latest published census (2011 if enacted now; govt may wait for 2027); women 1/3 seats for 15 years (PRS).
+- Examples: UP 80 -> 120; TN 39 -> 59 (58.5 rounded up); Kerala 20 -> 30 (PRS rule; matches Wikipedia table).
+- Delimitation Commission: SC judge chair, CEC, SEC; publishes draft per state, receives proposals, holds public sittings, then finalises (PRS).
+- PRS issue: TN 32% above average, Bihar 22% below average (seats per person) under frozen shares.
+- Lok Sabha passed 132nd Amendment 1 Dec 2026: 363 for, 166 against, 1 abstention (The Logical Indian).
+- Next: Rajya Sabha 2/3 (163 of 244 per Dynamite News 2 Dec), ratification by at least half the state legislatures (Art. 368(2) proviso), President.
+- Govt stated aim: 33% women's reservation ahead of 2029 general elections (The Logical Indian). Critics: delink women's reservation from delimitation (Outlook: opposition leaders, women's groups; Tharoor).
+- Map: datameet/maps states.geojson (Survey of India boundaries).
