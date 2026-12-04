@@ -4,6 +4,7 @@ Source code for the daily Shorts on [Coded Cosmos (@cosmoscoded)](https://www.yo
 
 | Date | Short | Domain | Watch |
 |---|---|---|---|
+| 2026-12-04 | [NASA Hit an Asteroid. Hera Just Saw the Hole](2026-12-04_source_code_18_dart_hera/) | Space · DART + Hera · ejecta recoil (β = 3.61) · GLSL ray-march | [YouTube](https://youtube.com/shorts/NNOBp9MU15E) |
 | 2026-12-02 | [Delimitation Bill 2026 Explained Simply](2026-12-02_delimitation_bill_explainer/) | Civics · India · 3D seat map · seat-share maths | [YouTube](https://youtube.com/shorts/S53EHgpuuQw) |
 | 2026-11-23 | [Riemann Hypothesis Solved? Watch the Primes Appear](2026-11-23_source_code_15_riemann/) | SOURCE CODE #15 · number theory · ζ zeros → prime staircase (explicit formula) · Lean proof news | [YouTube](https://youtube.com/shorts/1DgpWspFbWE) · [Instagram](https://www.instagram.com/reel/DgFl1ToTzhz/) |
 | 2026-11-22 | [How OpenAI's AI Agents Escaped & Hacked Hugging Face](2026-11-22_source_code_14_agents_escape/) | SOURCE CODE #14 · AI safety · sandbox escape · bandit toy model | [YouTube](https://youtube.com/shorts/u43AfO4n3vM) · [Instagram](https://www.instagram.com/reel/DgDVsKmz7Gb/) |
