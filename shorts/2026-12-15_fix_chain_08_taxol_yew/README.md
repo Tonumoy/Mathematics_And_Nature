@@ -1,6 +1,6 @@
 # FIX CHAIN #8 · How Did a Tree Become a Cancer Drug? 🌲💊
 
-YouTube Short: https://youtube.com/shorts/2M4xcmEW8ms · 58 s · 15 Dec 2026
+YouTube Short: https://youtube.com/shorts/2M4xcmEW8ms · Instagram: https://www.instagram.com/reel/Dg-M6BETXIj/ · 58 s · 15 Dec 2026
 
 Taxol (paclitaxel), a cancer drug, was first found in Pacific yew bark. Each fix made a new problem:
 
