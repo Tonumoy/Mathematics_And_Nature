@@ -1,0 +1,13 @@
+# FC#9 Why Does Everything We Send to Venus Die? — facts (checked 17 Dec 2026)
+- Venus surface ~465 °C mean (NASA Venus fact sheet: 737 K); Venera 13 site 457 °C, 89 atm (NASA NSSDCA). Lead melts 327 °C.
+- 89-92 bar ≈ pressure ~900 m under the ocean (NSSDCA/Guinness: ~1 km; spacedaily: ~900 m). On screen "~90× Earth's air pressure", VO "like nine hundred metres under the sea".
+- Venera landers = sealed pressure vessels, pre-cooled before entry (Wikipedia Venera 13 design; NASA).
+- Surface lifetimes (Wikipedia Venera / NSSDCA): V7 23 min, V8 ~50, V9 53, V10 65, V11 95, V12 110, V13 127 (record, planned 32), V14 57. Guinness: 127 min record.
+- Silicon stops working above ~250 °C (Tom's Hardware on Kyoto 2026 paper). Band gap Si 1.12 eV, 4H-SiC 3.26 eV (ratio 2.9 = "almost three times").
+- Leakage model: intrinsic carriers n_i ∝ T^1.5 exp(−Eg/2kT) (standard semiconductor physics; chart labelled "simple model").
+- NASA Glenn: SiC JFET ICs ran 60 days in GEER at 460 °C, 9.3 MPa (93 bar), Venus gas, no cooling, no protective package (NTRS 20205004603, 20240013278; science.nasa.gov).
+- SiC substrate leaks above ~350 °C (Live Science on Kaneko et al. 2026); thresholds drift (Tom's Hardware: >2 V conventional vs <0.1 V new at 400 °C).
+- Kyoto Univ. (Kaneko, Shibata, Kimoto) "Over 600 °C operation of ion-implantation-based SiC bottom-gate JFETs", APL Electronic Devices 2, 036113 (2026), doi 10.1063/5.0346734; standard ion implantation; wafer-scale with Phenitec mass-production fab, ICSCRM 27 Sep 2026; ScienceDaily 15 Dec 2026.
+- Not flown on Venus yet (Kyoto: aims include Venus exploration).
+- Shot list: L01 lander(AI) · L02 lead(AI) · L03 deep-sea sphere(AI) · L04 frosted capsule(AI) · L05 lander + our minutes chart · L06 hot chip(AI) · L07-08 our step diagram · L09 our leak curve · L10 wafer(AI)+curve+steps · L11 chamber(AI)+day counter · L12 chamber+drips · L13 wafer zoom+temp counter · L15 lander + STILL OPEN · L16 lander loop.
+- Images: AI-generated illustrations (bytedance-seedream-5-lite). VO: ElevenLabs Daniel eleven_v4. Music: ElevenLabs Music (unused take from 16 Dec, credits low).

@@ -1,0 +1,16 @@
+Every robot we ever landed on Venus died within two hours.
+It's hot enough to melt lead.
+And the air pushes like nine hundred metres under the sea.
+Fix one: build it like a submarine. Sealed, thick, and chilled before landing.
+It still cooked. The record? One hundred and twenty-seven minutes.
+Why? The heat breaks the chip.
+Chips run on electrons, tiny bits of electricity. To flow, they must hop up a step.
+Heat shakes them until they hop anyway. Now the chip can't switch off.
+Silicon quits near two hundred and fifty degrees. Venus is four hundred and sixty-five.
+Fix two: a tougher chip stuff, silicon carbide. Its step is almost three times higher.
+NASA ran these chips in fake Venus air for sixty days. No shell.
+But a bit hotter, even they start to leak, like a dripping tap.
+Fix three, this year: Kyoto made a tiny chip switch that works past six hundred degrees.
+And normal chip factories can make it.
+It hasn't flown yet. But one day, a robot could live on Venus for months.
+Send this to someone who thinks Mars is hard.
