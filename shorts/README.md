@@ -4,6 +4,7 @@ Source code for the daily Shorts on [Coded Cosmos (@cosmoscoded)](https://www.yo
 
 | Date | Short | Domain | Watch |
 |---|---|---|---|
+| 2026-12-21 | [An AI Was Asked to Find Planet 9. It Found This](2026-12-20_source_code_24_ai_planet_nine/) | Space × AI · shift-and-stack (SNR ∝ √N) · GLSL | [YouTube](https://youtube.com/shorts/37p57HNEMSo) |
 | 2026-12-07 | [Does Chernobyl's Black Mould Eat Radiation?](2026-12-07_source_code_19_chernobyl_fungus/) | Biology · radiotrophic fungi · space-colonisation growth model | [YouTube](https://youtube.com/shorts/3xfaIGia4-0) |
 | 2026-12-04 | [NASA Hit an Asteroid. Hera Just Saw the Hole](2026-12-04_source_code_18_dart_hera/) | Space · DART + Hera · ejecta recoil (β = 3.61) · GLSL ray-march | [YouTube](https://youtube.com/shorts/NNOBp9MU15E) |
 | 2026-12-02 | [Delimitation Bill 2026 Explained Simply](2026-12-02_delimitation_bill_explainer/) | Civics · India · 3D seat map · seat-share maths | [YouTube](https://youtube.com/shorts/S53EHgpuuQw) |
