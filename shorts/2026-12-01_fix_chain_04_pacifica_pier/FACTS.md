@@ -1,0 +1,13 @@
+# FC#4 Pacifica Pier - FACTS (checked 1 Dec 2026)
+- Pacifica Pier end (L-shaped section) fell into the sea Wed 25 Nov 2026 ~11 a.m. PT; nobody on the pier (Peninsula Press 27 Nov; BNO; The Inertia; Wikipedia "Pacifica Pier").
+- Opened Nov 1973; reinforced concrete; 1,140 ft; built to carry a 28-in treated-wastewater pipe (Wikipedia).
+- 4 Jun 2026: large crack in the concrete walkway -> pier closed indefinitely; emergency stabilization approved Aug 2026; full restoration est. >$60M; city now studying repair vs rebuild (Wikipedia; Peninsula Press).
+- Surf 25 Nov: 15 ft west swell @17 s, faces 20-25 ft (Surfline via The Inertia); NWS warned 20-30 ft breakers (BNO).
+- NOAA CO-OPS 9414290 San Francisco: 8.233 ft MLLW at 24 Nov 2026 10:06 LST (preliminary) - above the Nov record 7.97 ft (1982) per Peninsula Press. Annual MSL 1897-2026 linear trend 2.0 mm/yr = ~10 in since 1900 (own fit of NOAA monthly means; NOAA published trend ~1.98 mm/yr).
+- Shipworm (Teredo navalis) is a saltwater clam that bores wood (tunnels up to 60 cm); SF Bay 1919-21: ~1 major wharf/pier/ferry slip lost every two weeks for two years, $25M damage 1917-21 (Atlas Obscura citing Cohen 1997 / Nature; Wikipedia).
+- Creosote: deterrent found 1878; only penetrates a couple of inches; no treatment fully successful (Wikipedia; Atlas Obscura).
+- Chlorides break steel's passive layer in concrete; rust has a larger volume than the steel, pushes out, cracks and spalls concrete (Penn State CE584 notes; worldstainless.org).
+- Wave energy per unit area E = rho g H^2 / 8 (linear/Airy wave theory): double height -> 4x energy.
+- NOT claimed: that rust caused this collapse (no official structural cause published); VO says the pier "cracked in June" (fact) and "the wave was the last push".
+- Depth-limited breaking: a wave breaks when its height reaches roughly 0.78 x the water depth (McCowan 1894; standard coastal-engineering rule) -> deeper water at the pier lets bigger waves reach it unbroken. VO: 'Higher water lets bigger waves reach the pier.'
+- 1 Dec review fixes: June crack moved to L02 (no rust-cause claim), '1920' added to the shipworm line, tide = 'Nov record (prelim.)'.
