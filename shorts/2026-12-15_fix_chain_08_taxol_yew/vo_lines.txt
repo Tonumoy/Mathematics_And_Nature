@@ -1,0 +1,16 @@
+L01|This yew tree makes a drug that fights cancer.
+L02|Getting it almost killed the tree.
+L03|In the 1960s, scientists found it in yew bark. It's called taxol.
+L04|It stops cancer cells from multiplying.
+L05|Problem: ten kilos of bark give just one gram.
+L06|One patient needed bark from three to six old trees.
+L07|And peeling off the bark kills the tree.
+L08|Fix: use the needles. Needles grow back.
+L09|Chemists turn a molecule in the needles into taxol.
+L10|Problem: it takes many slow, costly steps.
+L11|Now scientists found the yew tree's full recipe.
+L12|They moved more than twenty yew genes into a fast-growing tobacco plant.
+L13|Its leaves made taxol, as much as yew bark. No tree cut down.
+L14|Yes, tobacco. Now making a cancer drug.
+L15|It's still a lab test, not a medicine yet.
+L16|From cutting trees to growing leaves. Send this to someone who loves trees.
