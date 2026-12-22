@@ -4,6 +4,7 @@ Source code for the daily Shorts on [Coded Cosmos (@cosmoscoded)](https://www.yo
 
 | Date | Short | Domain | Watch |
 |---|---|---|---|
+| 2026-12-13 | [Why Can't We Destroy Forever Chemicals?](2026-12-13_fix_chain_07_forever_chemicals/) | FIX CHAIN #7 · chemistry · PFAS · C–F bond · CDC NHANES data · half-life · GLSL ray-march | [YouTube](https://youtube.com/shorts/D_SHfVRlxM8) |
 | 2026-12-08 | [How NASA Took One Photo of 300 Million Stars](2026-12-08_fix_chain_06_roman_telescope/) | Space · NASA Roman first images · real NASA 3D model + mosaic | [YouTube](https://youtube.com/shorts/q3x1VRydSCk) |
 | 2026-12-07 | [Does Chernobyl's Black Mould Eat Radiation?](2026-12-07_source_code_19_chernobyl_fungus/) | Biology · radiotrophic fungi · space-colonisation growth model | [YouTube](https://youtube.com/shorts/3xfaIGia4-0) |
 | 2026-12-06 | [How do we know how far stars are? (FIX CHAIN #5)](2026-12-06_fix_chain_05_gaia_star_distance/) | Space · parallax · Gaia DR4 | [YouTube](https://youtube.com/shorts/NWouC4_kx7c) |
