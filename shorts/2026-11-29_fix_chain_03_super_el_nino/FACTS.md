@@ -1,0 +1,11 @@
+# FACTS — FIX CHAIN #3 Super El Niño (checked 29 Nov 2026)
+- Niño-3.4 has reached +2.5 °C; strong-to-very-strong El Niño likely through Jan-Mar 2027 (>79% chance); chance of a historic event exceeding El Niños since 1950. NOAA CPC ENSO Diagnostic Discussion, 12 Nov 2026 (cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.shtml). Used on screen: "+2.5°C", ">79% chance strong–very strong into 2027". VO says "about eighty percent".
+- WMO (UN News, 3 Sep 2026): Niño-3.4 1.5 °C above normal May-Jul, 2 °C by July, 2.6 °C in weekly readings late Jul-mid Aug; subsurface >8 °C above normal in parts; persistence to Feb 2027 ~100%.
+- NASA Earth Observatory (ScienceDaily 15 Nov 2026): sea levels higher than normal across central/eastern equatorial Pacific in Oct 2026, compared with Oct 1997 and Oct 2015.
+- 1876-78 Great Famine in India after monsoon failure; millions died (standard history; VO says "millions starved", no number).
+- Gilbert Walker: Director-General of Observatories in India from 1904; identified and named the Southern Oscillation (1924) from statistics of pressure records (Tahiti/Darwin see-saw = later SOI). Standard history (e.g. Katz 2002, Bull. AMS 83, 'Sir Gilbert Walker and a connection between El Niño and statistics'). On screen "1904–1924".
+- Jacob Bjerknes 1969, Monthly Weather Review 97, 163: 'Atmospheric teleconnections from the equatorial Pacific' — wind/SST positive feedback (Bjerknes feedback). 1924→1969 = 45 years.
+- 1982-83 El Niño "neither predicted nor detected until nearly at its peak", "strongest of the century up to that time" — NOAA PMEL 'Building TAO' (pmel.noaa.gov/gtmba/node/33).
+- TAO array: "full array of nearly 70 moorings ... completed ... Dec 1994" — same NOAA PMEL page. On-screen buoy grid is illustrative (69 dots at TAO-like lat/lon, 8N-8S, 137E-95W).
+- Model: Jin 1997 recharge oscillator (J. Atmos. Sci. 54, 811): dT/dt = R·T + γ·h, dh/dt = −r·h − α·b·T, R = γb − c. Our params c=1, γ=0.75, r=0.25, α=0.125, b=2.5·μ; μc=0.667 gives a 3.4-year cycle (real El Niños recur every ~2-7 years). μ=0.56 decays, 0.80 grows. Toy model, labelled.
+- Dropped (unverified): exact famine death toll, "strongest ever" claim for 2026.
