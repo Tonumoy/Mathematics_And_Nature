@@ -5,6 +5,7 @@ Source code for the daily Shorts on [Coded Cosmos (@cosmoscoded)](https://www.yo
 | Date | Short | Domain | Watch |
 |---|---|---|---|
 | 2026-12-07 | [Does Chernobyl's Black Mould Eat Radiation?](2026-12-07_source_code_19_chernobyl_fungus/) | Biology · radiotrophic fungi · space-colonisation growth model | [YouTube](https://youtube.com/shorts/3xfaIGia4-0) |
+| 2026-12-06 | [How do we know how far stars are? (FIX CHAIN #5)](2026-12-06_fix_chain_05_gaia_star_distance/) | Space · parallax · Gaia DR4 | [YouTube](https://youtube.com/shorts/NWouC4_kx7c) |
 | 2026-12-04 | [NASA Hit an Asteroid. Hera Just Saw the Hole](2026-12-04_source_code_18_dart_hera/) | Space · DART + Hera · ejecta recoil (β = 3.61) · GLSL ray-march | [YouTube](https://youtube.com/shorts/NNOBp9MU15E) |
 | 2026-12-02 | [Delimitation Bill 2026 Explained Simply](2026-12-02_delimitation_bill_explainer/) | Civics · India · 3D seat map · seat-share maths | [YouTube](https://youtube.com/shorts/S53EHgpuuQw) |
 | 2026-11-29 | [Super El Niño 2026: Why One Hot Ocean Dries Up Rain](2026-11-29_fix_chain_03_super_el_nino/) | FIX CHAIN #3 · climate · El Niño chain 1877→2026 · recharge oscillator (Jin 1997) · 3D Earth anomaly | [YouTube](https://youtube.com/shorts/61Tx1uCTV6M) |
