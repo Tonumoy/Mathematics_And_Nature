@@ -1,0 +1,12 @@
+# FC#6 facts (checked 8 Dec 2026)
+- 300 million stars, 28 fields of view, Milky Way core mosaic; "In under a day, we captured a 10-gigapixel image containing over 300 million stars"; full-res display "more than half a million 4K televisions" — NASA, "NASA's Roman Reveals Milky Way Heart" (science.nasa.gov, 7 Dec 2026) + asset page science.nasa.gov/asset/roman/galactic-center/
+- First images released 7 Dec 2026 at AGU (NASA media advisory; NASA first-images page lists 7 images incl. Beta Carinae coronagraph demo)
+- Same 2.4 m mirror as Hubble; 300-megapixel Wide Field Instrument; field of view "at least 100 times larger than Hubble's" — science.nasa.gov About Roman
+- 18 H4RG-10 detectors, 4096x4096 each, FOV 0.281 deg², 0.5-2.3 micron (infrared) — STScI Roman docs WFI Quick Reference
+- Sun-Earth L2, ~1 million miles, launched 30 Aug 2026 on Falcon Heavy — NASA media advisory
+- 100,000 transiting planets expected (Galactic Bulge Time-Domain Survey) — science.nasa.gov GBTDS page
+- Coronagraph blocks starlight; demo on Beta Carinae (~113 ly) — NASA first-images page
+- TO CHECK before voice: "camera kept cold / shade blocks Sun" wording vs NASA thermal description; "billions of times brighter" (Sun vs Earth reflected light ~10^10 visible).
+- Real assets (owner 8 Dec "use real assets"): galaxy-core picture = NASA/STScI Roman Milky Way core mosaic (assets.science.nasa.gov STScI-01M91239P2E7R443PXVB8R7Y3H, 12.5% res 12188x13478); telescope = NASA official Roman 3D model (science.nasa.gov/3d-resources, STL), materials/lighting/animation by our code. Illustrations labelled on screen.
+- 10-gigapixel: NASA "In under a day, we captured a 10-gigapixel image containing over 300 million stars."
+- Hubble box drawn at 1/100 of the 18-sensor footprint area (NASA "at least 100x"). Review PASS-WITH-FIXES, 8 fixes applied.

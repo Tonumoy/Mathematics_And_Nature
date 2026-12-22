@@ -1,0 +1,17 @@
+L01|Photograph the Sun at one clock time, every day, for a year.
+L02|It draws a giant eight in the sky.
+L03|In Delhi, the year's earliest sunset came in early December.
+L04|But the shortest day is December 22.
+L05|Why don't they match? Your clock and the Sun disagree.
+L06|Your clock says noon comes every 24 hours.
+L07|In December, the Sun's noon comes half a minute later each day.
+L08|Why? In early January, Earth passes closest to the Sun.
+L09|Near the Sun, Earth speeds up, like a ball rolling downhill.
+L10|Each day, Earth must turn a bit extra. That takes extra time.
+L11|Noon comes later, so the whole afternoon shifts later.
+L12|Sunset moves later, even while days get shorter.
+L13|Earth's tilt moves the Sun higher and lower through the year.
+L14|Up and down, plus late and early: together they draw the eight.
+L15|We drew it with NOAA's real sun maths, for Delhi.
+L16|Good news: your earliest sunset is already over.
+L17|Send this to someone who hates dark evenings.

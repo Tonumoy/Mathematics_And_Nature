@@ -1,0 +1,15 @@
+L01|This probe flew out of the Sun's bubble.
+L02|So where does our solar system end?
+L03|One answer: where the Sun's wind gives up.
+L04|The Sun blows a nonstop wind, like a hair dryer.
+L05|It spreads out, like spray from a can.
+L06|Twice as far, the same push spreads over four times the space.
+L07|Far out, it can't push back the thin gas between stars.
+L08|That's where the bubble ends.
+L09|In 2012, Voyager 1 got there.
+L10|Its detector saw the Sun's particles drop, almost overnight.
+L11|If Earth is one step from the Sun, that's 121 steps.
+L12|This month, NASA's new IMAP probe mapped the bubble.
+L13|It's shaped like a windsock. Its edge may hide a giant swirl of wind.
+L14|Voyager is now so far, a radio hello takes a whole day.
+L15|Send this to someone who thinks space has no walls.
