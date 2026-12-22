@@ -4,6 +4,7 @@ Source code for the daily Shorts on [Coded Cosmos (@cosmoscoded)](https://www.yo
 
 | Date | Short | Domain | Watch |
 |---|---|---|---|
+| 2026-12-16 | [Why Is the Earliest Sunset Before the Solstice?](2026-12-16_source_code_22_analemma_sunset/) | Space · analemma · equation of time · NOAA sun data (Delhi) | [YouTube](https://youtube.com/shorts/yH-2crBKUFY) |
 | 2026-12-15 | [How Did a Tree Become a Cancer Drug?](2026-12-15_fix_chain_08_taxol_yew/) | FIX CHAIN #8 · biology/medicine · taxol: bark → needles → yew genes in tobacco · PubChem 36314 molecule | [YouTube](https://youtube.com/shorts/2M4xcmEW8ms) · [Instagram](https://www.instagram.com/reel/Dg-M6BETXIj/) |
 | 2026-12-13 | [Why Can't We Destroy Forever Chemicals?](2026-12-13_fix_chain_07_forever_chemicals/) | FIX CHAIN #7 · chemistry · PFAS · C–F bond · CDC NHANES data · half-life · GLSL ray-march | [YouTube](https://youtube.com/shorts/D_SHfVRlxM8) |
 | 2026-12-08 | [How NASA Took One Photo of 300 Million Stars](2026-12-08_fix_chain_06_roman_telescope/) | Space · NASA Roman first images · real NASA 3D model + mosaic | [YouTube](https://youtube.com/shorts/q3x1VRydSCk) |
