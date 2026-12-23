@@ -4,6 +4,7 @@ Source code for the daily Shorts on [Coded Cosmos (@cosmoscoded)](https://www.yo
 
 | Date | Short | Domain | Watch |
 |---|---|---|---|
+| 2026-12-22 | [How Do You Kill a Superbug? Inject a Virus](2026-12-22_fix_chain_10_superbug_phage/) | FIX CHAIN #10 · biology × AI · bacteria growth model, N = 2^(minutes/20) · CDC resistance data | [YouTube](https://youtube.com/shorts/XtNRV2emBbU) |
 | 2026-12-21 | [An AI Was Asked to Find Planet 9. It Found This](2026-12-20_source_code_24_ai_planet_nine/) | Space × AI · shift-and-stack (SNR ∝ √N) · GLSL | [YouTube](https://youtube.com/shorts/37p57HNEMSo) |
 | 2026-12-17 | [Why Does Everything We Send to Venus Die?](2026-12-17_fix_chain_09_venus_electronics/) | FIX CHAIN #9 · engineering · chips that survive 465 °C (SiC band gap) | [YouTube](https://youtube.com/shorts/iqhHQDtNBSg) · [Instagram](https://www.instagram.com/reel/DhDV9pQMC1z/) |
 | 2026-12-16 | [Why Is the Earliest Sunset Before the Solstice?](2026-12-16_source_code_22_analemma_sunset/) | Space · analemma · equation of time · NOAA sun data (Delhi) | [YouTube](https://youtube.com/shorts/yH-2crBKUFY) |
