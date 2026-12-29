@@ -6,9 +6,21 @@
 
 <a href="https://www.youtube.com/@cosmoscoded"><img src="shorts/_gallery/banner.jpg" width="100%" alt="Coded Cosmos: nature is running on code"></a>
 
-43 short films about nature, space and maths, made with code. Tap a picture to watch, or open **Code** to see how it was made. [All code](shorts/) · [YouTube](https://www.youtube.com/@cosmoscoded) · [Instagram](https://www.instagram.com/tonumoy_mukherjee/)
+51 short films about nature, space and maths, made with code. Tap a picture to watch, or open **Code** to see how it was made. [All code](shorts/) · [YouTube](https://www.youtube.com/@cosmoscoded) · [Instagram](https://www.instagram.com/tonumoy_mukherjee/)
 
 <table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/Ys0hHAAa8kA"><img src="shorts/_gallery/thumbs/2026-12-29.jpg" width="190" alt="This Rule Grows a Leaf. Then It Grows Delhi"></a><br><b>This Rule Grows a Leaf. Then It Grows Delhi</b><br><sub><a href="https://youtube.com/shorts/Ys0hHAAa8kA">▶ Watch</a> · <a href="shorts/2026-12-29_source_code_29_leaf_and_delhi/">Code</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/B1yClFZ6a_8"><img src="shorts/_gallery/thumbs/2026-12-28.jpg" width="190" alt="AI Found 8 Letters That May Break DNA's Rule"></a><br><b>AI Found 8 Letters That May Break DNA's Rule</b><br><sub><a href="https://youtube.com/shorts/B1yClFZ6a_8">▶ Watch</a> · <a href="https://www.instagram.com/reel/DhgFz-qTi4E/">Reel</a> · <a href="shorts/2026-12-28_source_code_28_dna_eight_letters/">Code</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/cqMcoXH5XOA"><img src="shorts/_gallery/thumbs/2026-12-27.jpg" width="190" alt="Earth Will Be Late for New Year 2027"></a><br><b>Earth Will Be Late for New Year 2027</b><br><sub><a href="https://youtube.com/shorts/cqMcoXH5XOA">▶ Watch</a> · <a href="https://www.instagram.com/reel/DhdF-Y0Mg1a/">Reel</a> · <a href="shorts/2026-12-27_fix_chain_12_earth_is_late/">Code</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/7WxUL5U0yrU"><img src="shorts/_gallery/thumbs/2026-12-26.jpg" width="190" alt="Why Do Ants Get Stuck in a Death Spiral?"></a><br><b>Why Do Ants Get Stuck in a Death Spiral?</b><br><sub><a href="https://youtube.com/shorts/7WxUL5U0yrU">▶ Watch</a> · <a href="https://www.instagram.com/reel/DhahH14sIih/">Reel</a> · <a href="shorts/2026-12-26_source_code_27_ant_death_spiral/">Code</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/WzdgUN4F9ag"><img src="shorts/_gallery/thumbs/2026-12-25.jpg" width="190" alt="Newton vs Einstein: Who Was Right?"></a><br><b>Newton vs Einstein: Who Was Right?</b><br><sub><a href="https://youtube.com/shorts/WzdgUN4F9ag">▶ Watch</a> · <a href="https://www.instagram.com/reel/DhX8VRAsZKX/">Reel</a> · <a href="shorts/2026-12-25_fix_chain_11_newton_vs_einstein/">Code</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/EH8hmquBy9E"><img src="shorts/_gallery/thumbs/2026-12-24.jpg" width="190" alt="Every Snowflake Is a Letter. AI Is Learning to Read It"></a><br><b>Every Snowflake Is a Letter. AI Is Learning to Read It</b><br><sub><a href="https://youtube.com/shorts/EH8hmquBy9E">▶ Watch</a> · <a href="https://www.instagram.com/reel/DhVXbNXT-9T/">Reel</a> · <a href="shorts/2026-12-24_source_code_26_snowflake/">Code</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/u7-DLscwcpc"><img src="shorts/_gallery/thumbs/2026-12-23.jpg" width="190" alt="Why Does the Moon Look So Huge? It's a Trick"></a><br><b>Why Does the Moon Look So Huge? It's a Trick</b><br><sub><a href="https://youtube.com/shorts/u7-DLscwcpc">▶ Watch</a> · <a href="https://www.instagram.com/reel/DhSyxOEszEa/">Reel</a> · <a href="shorts/2026-12-23_source_code_25_moon_illusion/">Code</a></sub></td>
+<td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/XtNRV2emBbU"><img src="shorts/_gallery/thumbs/2026-12-22.jpg" width="190" alt="How Do You Kill a Superbug? Inject a Virus"></a><br><b>How Do You Kill a Superbug? Inject a Virus</b><br><sub><a href="https://youtube.com/shorts/XtNRV2emBbU">▶ Watch</a> · <a href="https://www.instagram.com/reel/DhQN_6zM9f1/">Reel</a> · <a href="shorts/2026-12-22_fix_chain_10_superbug_phage/">Code</a></sub></td>
+</tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/37p57HNEMSo"><img src="shorts/_gallery/thumbs/2026-12-21.jpg" width="190" alt="An AI Was Asked to Find Planet 9. It Found This"></a><br><b>An AI Was Asked to Find Planet 9. It Found This</b><br><sub><a href="https://youtube.com/shorts/37p57HNEMSo">▶ Watch</a> · <a href="https://www.instagram.com/reel/DhNpKf8sSBB/">Reel</a> · <a href="shorts/2026-12-20_source_code_24_ai_planet_nine/">Code</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/iqhHQDtNBSg"><img src="shorts/_gallery/thumbs/2026-12-17.jpg" width="190" alt="Why Does Everything We Send to Venus Die?"></a><br><b>Why Does Everything We Send to Venus Die?</b><br><sub><a href="https://youtube.com/shorts/iqhHQDtNBSg">▶ Watch</a> · <a href="https://www.instagram.com/reel/DhDV9pQMC1z/">Reel</a> · <a href="shorts/2026-12-17_fix_chain_09_venus_electronics/">Code</a></sub></td>
@@ -21,6 +33,13 @@
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/e6zbkpEBxho"><img src="shorts/_gallery/thumbs/2026-12-12.jpg" width="190" alt="Why Do the Geminids Come From a Rock?"></a><br><b>Why Do the Geminids Come From a Rock?</b><br><sub><a href="https://youtube.com/shorts/e6zbkpEBxho">▶ Watch</a> · <a href="shorts/2026-12-12_geminids_phaethon/">Code</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/q3x1VRydSCk"><img src="shorts/_gallery/thumbs/2026-12-08.jpg" width="190" alt="How NASA Took One Photo of 300 Million Stars"></a><br><b>How NASA Took One Photo of 300 Million Stars</b><br><sub><a href="https://youtube.com/shorts/q3x1VRydSCk">▶ Watch</a> · <a href="shorts/2026-12-08_fix_chain_06_roman_telescope/">Code</a></sub></td>
 </tr>
+</table>
+
+<details>
+<summary><b>Show the 35 earlier Shorts</b></summary>
+<br>
+
+<table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/3xfaIGia4-0"><img src="shorts/_gallery/thumbs/2026-12-07.jpg" width="190" alt="Does Chernobyl's Black Mould Eat Radiation?"></a><br><b>Does Chernobyl's Black Mould Eat Radiation?</b><br><sub><a href="https://youtube.com/shorts/3xfaIGia4-0">▶ Watch</a> · <a href="shorts/2026-12-07_source_code_19_chernobyl_fungus/">Code</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/NWouC4_kx7c"><img src="shorts/_gallery/thumbs/2026-12-06.jpg" width="190" alt="How Do We Know How Far Stars Are?"></a><br><b>How Do We Know How Far Stars Are?</b><br><sub><a href="https://youtube.com/shorts/NWouC4_kx7c">▶ Watch</a> · <a href="shorts/2026-12-06_fix_chain_05_gaia_star_distance/">Code</a></sub></td>
@@ -33,13 +52,6 @@
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/61Tx1uCTV6M"><img src="shorts/_gallery/thumbs/2026-11-29.jpg" width="190" alt="Super El Niño 2026: Why a Hot Ocean Dries Up Rain"></a><br><b>Super El Niño 2026: Why a Hot Ocean Dries Up Rain</b><br><sub><a href="https://youtube.com/shorts/61Tx1uCTV6M">▶ Watch</a> · <a href="shorts/2026-11-29_fix_chain_03_super_el_nino/">Code</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/sKoKW8IjkXI"><img src="shorts/_gallery/thumbs/2026-11-28.jpg" width="190" alt="Why Are Saturn's Rings So Flat?"></a><br><b>Why Are Saturn's Rings So Flat?</b><br><sub><a href="https://youtube.com/shorts/sKoKW8IjkXI">▶ Watch</a> · <a href="shorts/2026-11-28_saturn_rings/">Code</a></sub></td>
 </tr>
-</table>
-
-<details>
-<summary><b>Show the 27 earlier Shorts</b></summary>
-<br>
-
-<table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/sk_XmHv46WU"><img src="shorts/_gallery/thumbs/2026-11-24.jpg" width="190" alt="2 Numbers Guard Your Money, Until Quantum Comes"></a><br><b>2 Numbers Guard Your Money, Until Quantum Comes</b><br><sub><a href="https://youtube.com/shorts/sk_XmHv46WU">▶ Watch</a> · <a href="https://www.instagram.com/reel/DgIHuLrscjD/">Reel</a> · <a href="shorts/2026-11-24_fix_chain_02_primes_bank/">Code</a></sub></td>
 <td align="center" valign="top" width="25%"><a href="https://youtube.com/shorts/1DgpWspFbWE"><img src="shorts/_gallery/thumbs/2026-11-23.jpg" width="190" alt="Riemann Hypothesis Solved? Watch the Primes Appear"></a><br><b>Riemann Hypothesis Solved? Watch the Primes Appear</b><br><sub><a href="https://youtube.com/shorts/1DgpWspFbWE">▶ Watch</a> · <a href="https://www.instagram.com/reel/DgFl1ToTzhz/">Reel</a> · <a href="shorts/2026-11-23_source_code_15_riemann/">Code</a></sub></td>
