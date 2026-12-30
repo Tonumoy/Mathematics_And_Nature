@@ -4,6 +4,7 @@ Source code for the daily Shorts on [Coded Cosmos (@cosmoscoded)](https://www.yo
 
 | Date | Short | Domain | Watch |
 |---|---|---|---|
+| 2026-12-30 | [How to Build a Fly (and Why You Always Miss)](2026-12-30_source_code_30_how_to_build_a_fly/) | SOURCE CODE #30 · biology × engineering · real fly scans, MuJoCo leg joints, three.js | [YouTube](https://youtube.com/shorts/bT9xybrSDa4) · [Instagram](https://www.instagram.com/reel/DhkxrJITAbW/) |
 | 2026-12-29 | [This Rule Grows a Leaf. Then It Grows Delhi](2026-12-29_source_code_29_leaf_and_delhi/) | SOURCE CODE #29 · maths × nature · leaf-vein model + real OpenStreetMap streets | [YouTube](https://youtube.com/shorts/Ys0hHAAa8kA) |
 | 2026-12-28 | [AI Found 8 Letters That May Break DNA's Rule](2026-12-28_source_code_28_dna_eight_letters/) | SOURCE CODE #28 · biology × AI · path-traced real DNA atoms (PDB) | [YouTube](https://youtube.com/shorts/B1yClFZ6a_8) · [Instagram](https://www.instagram.com/reel/DhgFz-qTi4E/) |
 | 2026-12-27 | [Earth Will Be Late for New Year 2027](2026-12-27_fix_chain_12_earth_is_late/) | FIX CHAIN #12 · space × calendar · 1,258 computed equinoxes | [YouTube](https://youtube.com/shorts/cqMcoXH5XOA) · [Instagram](https://www.instagram.com/reel/DhdF-Y0Mg1a/) |
